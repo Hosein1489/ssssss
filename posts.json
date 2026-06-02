@@ -1,0 +1,171 @@
+{
+  "post_1780375395_b77ba7": {
+    "id": "post_1780375395_b77ba7",
+    "status": "sent",
+    "send_type": "instant",
+    "text": "ncn\n\n🏷️ ادمین",
+    "button_text": null,
+    "button_url": null,
+    "media_type": "photo",
+    "is_voice": false,
+    "sent_at": "1405/03/12 08:13",
+    "sent_timestamp": 1780375395.007988,
+    "created_timestamp": 1780375395.0079882,
+    "results": [
+      "تلگرام: ✅",
+      "بله: ✅",
+      "روبیکا: ✅"
+    ],
+    "panel": "تلگرام",
+    "admin_id": 8310236520,
+    "admin_name": "Mohammed hossein Faghihi",
+    "admin_username": "@Hoseinfaghihi_pv"
+  },
+  "post_1780375528_59926f": {
+    "id": "post_1780375528_59926f",
+    "status": "cancelled",
+    "send_type": "scheduled",
+    "text": "fbeb\n\n🏷️ ادمین",
+    "button_text": null,
+    "button_url": null,
+    "media_type": null,
+    "media_path": null,
+    "is_voice": false,
+    "scheduled_time": "1405/03/12 09:00",
+    "scheduled_timestamp": 1780378200.0,
+    "created_at": "1405/03/12 08:15",
+    "created_timestamp": 1780375528.9480867,
+    "sent": false,
+    "panel": "تلگرام",
+    "admin_id": 8310236520,
+    "admin_name": "Mohammed hossein Faghihi",
+    "admin_username": "@Hoseinfaghihi_pv",
+    "cancelled_at": "1405/03/12 08:15",
+    "cancelled_timestamp": 1780375539.188778,
+    "cancelled_by_id": 8310236520,
+    "cancelled_by_name": "Mohammed hossein Faghihi",
+    "cancelled_by_username": "@Hoseinfaghihi_pv"
+  },
+  "post_1780375741_d19b1f": {
+    "id": "post_1780375741_d19b1f",
+    "status": "sent",
+    "send_type": "instant",
+    "text": "دصمب\n\n🏷️ ادمین\n\nتست",
+    "button_text": null,
+    "button_url": null,
+    "media_type": null,
+    "is_voice": false,
+    "sent_at": "1405/03/12 08:19",
+    "sent_timestamp": 1780375741.436903,
+    "created_timestamp": 1780375741.436903,
+    "results": [
+      "تلگرام: ✅",
+      "بله: ✅",
+      "روبیکا: ✅"
+    ],
+    "panel": "تلگرام",
+    "admin_id": 8310236520,
+    "admin_name": "Mohammed hossein Faghihi",
+    "admin_username": "@Hoseinfaghihi_pv"
+  },
+  "post_1780376104_87129c": {
+    "id": "post_1780376104_87129c",
+    "status": "deleted",
+    "send_type": "instant",
+    "text": "jnhwedvcljieowkdlkwejifo\n\n🏷️ ادمین",
+    "button_text": null,
+    "button_url": null,
+    "media_type": null,
+    "is_voice": false,
+    "sent_at": "1405/03/12 08:25",
+    "sent_timestamp": 1780376104.918868,
+    "created_timestamp": 1780376104.918868,
+    "results": [
+      "تلگرام: ✅",
+      "بله: ✅",
+      "روبیکا: ✅"
+    ],
+    "channel_messages": [
+      {
+        "platform": "telegram",
+        "channel_id": "@wegrbeber5hbe",
+        "message_id": 35,
+        "has_media": false,
+        "media_type": null
+      },
+      {
+        "platform": "bale",
+        "channel_id": "@CodeAfrooz",
+        "message_id": 8476,
+        "has_media": false,
+        "media_type": null
+      },
+      {
+        "platform": "rubika",
+        "channel_id": "c0Dkzqh0ee41c5da6656464e8cdf4110",
+        "message_id": "1769304229043888551",
+        "has_media": false,
+        "media_type": null
+      }
+    ],
+    "panel": "تلگرام",
+    "admin_id": 8310236520,
+    "admin_name": "Mohammed hossein Faghihi",
+    "admin_username": "@Hoseinfaghihi_pv",
+    "deleted_at": "1405/03/12 08:25",
+    "deleted_timestamp": 1780376130.15083,
+    "deleted_by_id": 8310236520,
+    "deleted_by_name": "Mohammed hossein Faghihi",
+    "delete_results": [
+      "تلگرام: ✅",
+      "بله: ✅",
+      "روبیکا: ✅"
+    ]
+  },
+  "post_1780376228_11d230": {
+    "id": "post_1780376228_11d230",
+    "status": "sent",
+    "send_type": "instant",
+    "text": "سلاام خوبی؟",
+    "button_text": null,
+    "button_url": null,
+    "media_type": "photo",
+    "is_voice": false,
+    "sent_at": "1405/03/12 08:27",
+    "sent_timestamp": 1780376228.706285,
+    "created_timestamp": 1780376228.7062852,
+    "results": [
+      "تلگرام: ✅",
+      "بله: ✅",
+      "روبیکا: ✅"
+    ],
+    "channel_messages": [
+      {
+        "platform": "telegram",
+        "channel_id": "@wegrbeber5hbe",
+        "message_id": 36,
+        "has_media": true,
+        "media_type": "photo"
+      },
+      {
+        "platform": "bale",
+        "channel_id": "@CodeAfrooz",
+        "message_id": 8477,
+        "has_media": true,
+        "media_type": "photo"
+      },
+      {
+        "platform": "rubika",
+        "channel_id": "c0Dkzqh0ee41c5da6656464e8cdf4110",
+        "message_id": "1769305229556888551",
+        "has_media": true,
+        "media_type": "photo"
+      }
+    ],
+    "panel": "تلگرام",
+    "admin_id": 8310236520,
+    "admin_name": "Mohammed hossein Faghihi",
+    "admin_username": "@Hoseinfaghihi_pv",
+    "edited_at": "1405/03/12 08:27"
+  }
+}

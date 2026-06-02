@@ -1,0 +1,40 @@
+{
+  "bot_token": "8424889196:AAHoJ_dYeSwKE-txWjZROIuBOe2hJsQS6DM",
+  "main_admin_id": 8310236520,
+  "other_admins": [],
+  "rubika_bot_token": "BGCEJD0TWHQHAKLNCHCFQOEAWXCQOMYWEZTCHMSGSBCBCCODRFMFWPSQSLDFBJQM",
+  "whatsapp": {
+    "enabled": false
+  },
+  "bale_bot_token": "1103516474:0pgg4mHhdlBq324ffhSC4cWYJu6lG_c0Z2k",
+  "bale_main_admin_id": 211500839,
+  "bale_other_admins": [],
+  "admin_tags": {
+    "8310236520": "ادمین",
+    "211500839": "سلام خوبی ؟"
+  },
+  "fixed_footer_text": "",
+  "instagram": {
+    "enabled": false,
+    "username": "",
+    "password": ""
+  },
+  "channels": [
+    {
+      "platform": "telegram",
+      "channel_id": "@wegrbeber5hbe",
+      "enabled": true
+    },
+    {
+      "platform": "bale",
+      "channel_id": "@CodeAfrooz",
+      "enabled": true,
+      "bot_token": "1103516474:0pgg4mHhdlBq324ffhSC4cWYJu6lG_c0Z2k"
+    },
+    {
+      "platform": "rubika",
+      "channel_id": "c0Dkzqh0ee41c5da6656464e8cdf4110",
+      "enabled": true
+    }
+  ]
+}
